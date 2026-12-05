@@ -1,6 +1,6 @@
 # # 🐍 Python OOP: Polymorphism with Classes
-## NAME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 ## 🎯 AIM
 
 To create two specific classes — `Beans` and `Mango`. Then, create a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
